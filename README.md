@@ -1,5 +1,11 @@
 # VELA DRIFT — Atlas Survey
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/masboyalexandria/makefun-vela-drift/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/masboyalexandria/makefun-vela-drift/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
+An entry in make.fun's [best space exploration game](https://make.fun/bounty/best-space-exploration-game-20261204-1200) competition.
+
 A space-exploration game for desktop Chrome. Pilot the survey ship **SS Vela** across an
 uncharted drift of twelve star systems, scan planets for resources and discoveries, and
 complete the atlas before fuel, hull, or luck runs out.
